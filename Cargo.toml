@@ -1,0 +1,10 @@
+[package]
+name = "larsync"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+base64 = "0.23.1"
+ratatui = "0.30"
+ureq = { version = "3", default-features = false }
+zeroize = "1.9.2"
